@@ -1,5 +1,5 @@
 resource "azurerm_virtual_machine" "main" {
-  for_each = toset(local.network_interface_name)
+  for_each = toset(local.network_interface_names)
 
   name                  = "${var.prefix}-${each.key}-vm"
   location              = azurerm_resource_group.example.location

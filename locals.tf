@@ -1,5 +1,5 @@
 locals {
-  network_interface_name = ["dev", "prod"]
+  network_interface_names = ["dev", "prod"]
   security_rules = [
     {
       name                       = "front"
